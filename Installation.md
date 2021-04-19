@@ -1,1 +1,1 @@
-How to instal the package
+## Quick Install
