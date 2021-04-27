@@ -1,0 +1,3 @@
+Looms compatible with MaxMSP are arduino devices that can either have their own wifi network (access point/AP mode) or connect to a wifi network (client mode). Over a network, the Loom can send and receive JSON files. Files sent from the device include sensor information, device name, and instance number. Files sent to the device are typically commands such as ones you might use to control the Neopixel or bring the Loom onto another wifi network. Under the hood, the Loom is runs a C++ file that continually measures data, packages it, publishes it, and subscribes to updates from MaxMSP.
+
+Loom4Max is just one of many projects for this device. To learn more about the Loom, visit the Loom wiki [here](https://github.com/OPEnSLab-OSU/Loom/wiki)
