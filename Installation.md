@@ -12,9 +12,13 @@ The first order of business is to download a zip file with the code on this repo
 
 Unzip this file. Take this folder and put it in the folder (User) > Documents > Max 8 > Packages
 
+![Drag Loom4Max folder gif](https://github.com/udellc/Loom4Max/blob/main/gifs/LoomPackDrag.gif)
+
 ## Install Java
 
 Ensure Java is installed, especially if you are a windows user. This can be done [here](https://www.java.com/en/download/manual.jsp)
+
+![Install Java gif](https://github.com/udellc/Loom4Max/blob/main/gifs/04.javainstall.gif)
 
 ## Download Java Virtual Machine (JVM)
 
@@ -28,6 +32,8 @@ Look for Oracle JDK and click the [JDK download link](https://www.oracle.com/jav
 
 Choose the operating system that matches your computer and download.
 
+![Java Oracle Download gif](https://github.com/udellc/Loom4Max/blob/main/gifs/05.jdk.gif)
+
 ## Restart Max
 
 Lastly, restart MaxMSP, and your computer as well. Reopen Max
@@ -35,3 +41,5 @@ Lastly, restart MaxMSP, and your computer as well. Reopen Max
 ## In Max
 
 On the top menu (Mac) or on the top of a MaxMSP window (Windows), Extras > Loom > 00.Sensors > 01.WattsonConnect
+
+![Start Max gif](https://github.com/udellc/Loom4Max/blob/main/gifs/OpenWattson.gif)
