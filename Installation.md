@@ -6,6 +6,8 @@ Welcome to Loom4Max!
 
 The first order of business is to download a zip file with the code on this repository. Under the [code tab of this repository](https://github.com/udellc/Loom4Max) click on the green code button, then "Download Zip" from the menu that appears.
 
+![Download Loom4Max gif](https://github.com/udellc/Loom4Max/blob/main/gifs/Loom4MaxGitDown.gif)
+
 ## Unzip
 
 Unzip this file. Take this folder and put it in the folder (User) > Documents > Max 8 > Packages
