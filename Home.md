@@ -19,7 +19,7 @@ This is not a comprehensive list, but a list of some debugging techniques that y
 
 * Use the serial monitor in the arduino ide (top right question mark icon) in order to see updates from the device.
 * Use “Loom.begin_serial(true)” to have the device wait till you open the serial monitor to start its script. This is crucial to view startup activity.
-* When struggling to view a Loom device in AP mode
+* When struggling to view a Loom device in AP mode:
 > * Press the "Send IP" button on the module core. 
 > * Change the instance number on the module core, then change it back. 
 > * Delete the current module core and generate another one from the patch generator. 
