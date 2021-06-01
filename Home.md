@@ -1,7 +1,7 @@
-# An intro to Loom
+# An intrdoction to Loom
 
 ## Summary
-This document exists as an introduction to what the Loom device is. I would suggest reading this whole document, but it is designed to be read quickly to save you time. The idea is to be a living document that developers can add to all the time in order to make the beginning phases of development easier. I (Stuart Allen) am the original author, and my URSA project was closely focused on Loom4Max, and thus most of the information here initially will focus on this project and URSA. However, the scope of the Loom is wide and there are many projects.
+This document exists as an introduction to what the Loom device is. I would suggest reading this whole document if you are beginning development, but it is designed to be read quickly to save you time. The idea is to be a living document that developers can add to all the time in order to make the beginning phases of development easier. I (Stuart Allen) am the original author, and my URSA project was closely focused on Loom4Max, and thus most of the information here initially will focus on this project and URSA. However, the scope of the Loom is wide and there are many projects.
 
 ## What is the Loom?
 The Loom is an arduino device, typically capable of sending information over some sort of wireless communication. For Loom4Max this channel is a wifi network. The following is a visual representation of the Loom’s communication in Loom4Max projects:
