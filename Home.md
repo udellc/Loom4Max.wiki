@@ -5,7 +5,7 @@ This document exists as an introduction to what the Loom device is. I would sugg
 
 ## What is the Loom?
 The Loom is an arduino device, typically capable of sending information over some sort of wireless communication. For Loom4Max this channel is a wifi network. The following is a visual representation of the Loom’s communication in Loom4Max projects:
-
+![Loom diagram](https://github.com/udellc/Loom4Max/blob/main/gifs/loomDiagram.png)
 In this project the Loom has sensors and actuators (things like motors). A JSON file containing sensor data and other information is constantly sent to computers connected to the same Wi-Fi network. These files are visible through MaxMSP, which uses javascript under the hood. MaxMSP can also send JSON files back to the device that act as commands for the actuators.
 
 ## What should my first steps be?
