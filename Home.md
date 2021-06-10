@@ -13,7 +13,7 @@ In this project the Loom has sensors and actuators (things like motors). A JSON 
 ## What should my first steps be?
 Bookmark the OPENsLab-OSU/Loom github and follow the quick start guide. If you are developing for Loom4Max also bookmark the Loom4Max github and follow the installation guide. Ask Dr. Udell to make you a developer if you would like to make changes to the code here. If you are a Loom4Max developer see the section under this to create an example.
 
-Also please join the discord [here](https://discord.gg/e5McyUFFtK). Ask Dr. Udell to make you a Loom-Developer to have special permissions like editing the rules channel.
+Also please join the discord [here](https://discord.gg/e5McyUFFtK). This is a place where you and other students can discuss tips, ideas, and issues. Ask Dr. Udell to make you a Loom-Developer to have special permissions like editing the rules channel.
 
 ## How do I upload code to the device?
 If you are a Loom4Max developer follow along with this example (download all these files, move them into your arduino folder, and open them in the arduino ide). Connect your Loom to your laptop and select the correct board type under tools->Board:->Loom SAMD Boards->loomified feather M0. Then reset the device by pressing the reset button near the usb port. If it is between two boards like on the Wattson, use an object like a guitar pick to reach between. DO NOT USE SOMETHING METAL. You can pull them apart and use your finger, but this method is much faster. Then select the correct port, the port number will likely have decreased. Then hit the upload button. You will have to reset the device whenever you upload code.
