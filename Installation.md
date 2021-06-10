@@ -46,4 +46,4 @@ On the top menu (Mac) or on the top of a MaxMSP window (Windows), Extras > Loom 
 
 ## Join the discord
 
-If you please you can join the Loom Support Group discord [here](https://discord.gg/e5McyUFFtK)!
+If you please, you can join the Loom Support Group discord [here](https://discord.gg/e5McyUFFtK) to discuss issues, tips, and ideas!
