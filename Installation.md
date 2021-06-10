@@ -43,3 +43,7 @@ Lastly, restart MaxMSP, and your computer as well. Reopen Max
 On the top menu (Mac) or on the top of a MaxMSP window (Windows), Extras > Loom > 00.Sensors > 01.WattsonConnect
 
 ![Start Max gif](https://github.com/udellc/Loom4Max/blob/main/gifs/OpenWattson.gif)
+
+## Join the discord
+
+If you please you can join the Loom Support Group discord [here](https://discord.gg/e5McyUFFtK)!
