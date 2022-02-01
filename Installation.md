@@ -1,6 +1,8 @@
 # Quick Install
 
 Welcome to Loom4Max!
+Download Max if you have not already. 
+[Download Max Here](https://cycling74.com/downloads)
 
 ## Download a zip file of the code
 
