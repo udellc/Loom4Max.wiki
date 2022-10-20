@@ -20,7 +20,7 @@ Unzip this file. Take this folder and put it in the folder (User) > Documents > 
 
 ## Install Java
 
-Ensure Java is installed, especially if you are a windows user. This can be done [here](https://www.java.com/en/download/manual.jsp)
+Ensure Java is installed, especially if you are a windows user. The latest version is what you want. The version number on this animation is likely not the latest version number. This can be done [here](https://www.java.com/en/download/manual.jsp)
 
 ![Install Java gif](https://github.com/udellc/Loom4Max/blob/main/gifs/04.javainstall.gif)
 
@@ -28,6 +28,7 @@ Ensure Java is installed, especially if you are a windows user. This can be done
 
 THIS STEP MUST BE DONE EVEN IF JAVA IS ALREADY INSTALLED.
 
+The latest version is what you want. The version number on this animation is likely not the latest version number.
 In a google search, type in: download oracle java
 
 Click Java SE Downloads
