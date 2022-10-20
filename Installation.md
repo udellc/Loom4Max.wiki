@@ -6,9 +6,9 @@ You MUST Download Max if you have not already.
 [Download Max Here](https://cycling74.com/downloads)
 You should open this Max 8 application on your computer after downloading. This makes the folders on your computer that you will need to place the following files into.
 
-## Download a zip file of the code
+## Next, Download a zip file of the code
 
-The first order of business is to download a zip file with the code on this repository. Under the [code tab of this repository](https://github.com/udellc/Loom4Max) click on the green code button, then "Download Zip" from the menu that appears.
+After downloading and opening up Max, please download the code zip file on this repository. Under the [code tab of this repository](https://github.com/udellc/Loom4Max) click on the green code button, then "Download Zip" from the menu that appears.
 
 ![Download Loom4Max gif](https://github.com/udellc/Loom4Max/blob/main/gifs/Loom4MaxGitDown.gif)
 
