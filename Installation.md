@@ -1,8 +1,10 @@
 # Quick Install
 
 Welcome to Loom4Max!
-Download Max if you have not already. 
+
+You MUST Download Max if you have not already.
 [Download Max Here](https://cycling74.com/downloads)
+You should open this Max 8 application on your computer after downloading. This makes the folders on your computer that you will need to place the following files into.
 
 ## Download a zip file of the code
 
