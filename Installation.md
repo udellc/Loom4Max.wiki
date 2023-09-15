@@ -34,7 +34,7 @@ Ensure Java is installed, especially if you are a windows user. The latest versi
 
 ## Download Java Virtual Machine (JVM)
 
-THIS STEP MUST BE DONE EVEN IF JAVA IS ALREADY INSTALLED.
+THIS STEP used to be required for Mac and Windows, but the step above now seems to install this package as well. This info is being kept in the case it needs to be performed manually. If your Loom4Max apps are not running properly, this is probably why.
 
 The latest version is what you want. The version number on this animation is likely not the latest version number.
 In a google search, type in: download oracle java
