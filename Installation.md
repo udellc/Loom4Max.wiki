@@ -14,7 +14,15 @@ After downloading and opening up Max, please download the code zip file on this 
 
 ## Unzip
 
-Unzip this file. Take this folder and put it in the folder (User) > Documents > Max 8 > Packages
+Unzip this file. Inside - Find the folder labeled "Loom." Put that folder into the following place on your computer:
+
+###WINDOWS
+
+C:\ProgramData\Max 8\Packages\
+
+###MAC
+
+(User) / Documents / Max 8 / Packages
 
 ![Drag Loom4Max folder gif](https://github.com/udellc/Loom4Max/blob/main/gifs/LoomPackDrag.gif)
 
