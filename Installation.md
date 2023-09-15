@@ -16,11 +16,11 @@ After downloading and opening up Max, please download the code zip file on this 
 
 Unzip this file. Inside - Find the folder labeled "Loom." Put that folder into the following place on your computer:
 
-###WINDOWS
+### WINDOWS
 
 C:\ProgramData\Max 8\Packages\
 
-###MAC
+### MAC
 
 (User) / Documents / Max 8 / Packages
 
