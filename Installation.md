@@ -34,7 +34,7 @@ Installers for Developer versions of Java are hosted below. Please download and 
 
 Mac issue. We've had one known issue on Mac documented here. Alternative download link is here:
 Forum: https://cycling74.com/forums/'cannot-get_java_vm'-and-'unable-to-create-jvm<https://cycling74.com/forums/%27cannot-get_java_vm%27-and-%27unable-to-create-jvm>'
-[Download:] (https://www.oracle.com/java/technologies/downloads/#jdk21-mac)
+![Download:] (https://www.oracle.com/java/technologies/downloads/#jdk21-mac)
 
 Mac Mx processors: (link to Java installer coming soon!)
 
