@@ -26,28 +26,11 @@ C:\ProgramData\Max 8\Packages\
 
 ![Drag Loom4Max folder gif](https://github.com/udellc/Loom4Max/blob/main/gifs/LoomPackDrag.gif)
 
-## Install Java
+## Install Java JVM
 
-Ensure Java is installed, especially if you are a windows user. The latest version is what you want. The version number on this animation is likely not the latest version number. This can be done [here](https://www.java.com/en/download/manual.jsp)
+Installers for Developer versions of Java are hosted below. Please download and install BOTH java packages for your operating system.
 
-![Install Java gif](https://github.com/udellc/Loom4Max/blob/main/gifs/04.javainstall.gif)
-
-## Download Java Virtual Machine (JVM)
-
-THIS STEP used to be required for Mac and Windows, but the step above now seems to install this package as well. This info is being kept in the case it needs to be performed manually. If your Loom4Max apps are not running properly, this is probably why.
-
-The latest version is what you want. The version number on this animation is likely not the latest version number.
-In a google search, type in: download oracle java
-
-Click Java SE Downloads
-
-This is the last known archived version to work: [JDK download link](https://www.oracle.com/java/technologies/javase/jdk15-archive-downloads.html)
-
-Look for Oracle JDK and click the [JDK download link](https://www.oracle.com/java/technologies/javase-downloads.html)
-
-Choose the operating system that matches your computer and download.
-
-![Java Oracle Download gif](https://github.com/udellc/Loom4Max/blob/main/gifs/05.jdk.gif)
+[Loom4MaxJava](https://drive.google.com/drive/folders/1K8lUoYu99UaIMAt0vMyl9IC6MbypdHvN?usp=sharing)
 
 ## Restart Max
 
