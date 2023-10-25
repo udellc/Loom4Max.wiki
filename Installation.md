@@ -28,9 +28,15 @@ C:\ProgramData\Max 8\Packages\
 
 ## Install Java JVM
 
-Installers for Developer versions of Java are hosted below. Please download and install BOTH java packages for your operating system.
+Installers for Developer versions of Java are hosted below. Please download and install the java package for your operating system.
 
 [Loom4MaxJava](https://drive.google.com/drive/folders/1K8lUoYu99UaIMAt0vMyl9IC6MbypdHvN?usp=sharing)
+
+Mac issue. We've had one known issue on Mac documented here. Alternative download link is here:
+Forum: https://cycling74.com/forums/'cannot-get_java_vm'-and-'unable-to-create-jvm<https://cycling74.com/forums/%27cannot-get_java_vm%27-and-%27unable-to-create-jvm>'
+[Download:] (https://www.oracle.com/java/technologies/downloads/#jdk21-mac)
+
+Mac Mx processors: (link to Java installer coming soon!)
 
 ## Restart Max
 
